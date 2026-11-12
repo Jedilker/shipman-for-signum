@@ -1,0 +1,53 @@
+# NOTICE — Telif, Gizlilik ve Kapsam Bildirimi
+
+## 1. Kaynak işletme belgeleri (MIT lisansı kapsamı dışında)
+
+`context/kaynaklar/belgeler/` klasöründeki 31 belge **Signum Destek Hizmetleri ve Ticaret A.Ş.**'nin işletme belgeleridir ve **telif hakkı şirkete aittir**. Deponun kökündeki MIT lisansı bu belgeleri kapsamaz.
+
+Belgesel telif ibaresi bulunanlar:
+
+| Belge | İbare |
+|---|---|
+| `SQEMS/SQEMS MANUAL 09.01.2023.pdf` | "© Signum Destek Hizmetleri ve Ticaret AS All Rights Reserved" |
+| `Fuel Changeover Procedures Manual/…pdf` | İçerik parçası: "© Lloyd's Register 2009" (FOBAS hesaplayıcısı) |
+
+Bu belgeler, gemi yönetimi iş akışının ve becerinin dayandığı **kanonik kaynaklardır**.
+Yayımlanmadan önce şirketin yayım politikası doğrultusunda kontrol edilmelidir; lisans
+altında yeniden dağıtımı hak sahibinin iznine tabidir.
+
+## 2. Türetilmiş bağlam dosyaları
+
+`context/` altındaki türetilmiş özetler, aşağıdaki yöntemle üretilmiştir:
+
+- Orijinal belgelerden **metin çıkarımı** (pypdf / pdfplumber / PyMuPDF / python-docx)
+- Konu bazlı **eleme, özetleme ve tablolama**
+- Her kuralın **kaynak belgesi ve bölüm numarasıyla** referanslandırılması
+- Çelişkilerin düzeltilmeden **işaretlenmesi**
+
+## 3. Kişisel veri
+
+Bu depoda **kişisel veri bulunmaz.**
+
+- Mürettebat listelerindeki ad, pasaport no, denizcilik cüzdanı no, T.C. Kimlik No,
+  doğum tarihi ve benzeri alanlar `context/` dosyalarına kopyalanmamıştır.
+- `context/` altında yalnızca **toplu istatistik** (departman toplamları, uyruk dağılımı,
+  belge geçerlilik sayıları) bulunur.
+- `context/kaynaklar/belgeler/` içindeki işletme belgeleri kişisel veri içermez.
+
+Saha çalışması dosyaları (bütçe çalışma kitapları, alarm log CSV'leri, mürettebat listesi,
+fiyat çalışmaları) **bu depoya dahil değildir**. Bunların türetilmiş özetleri
+`context/calisma-kumeleri/` altındadır.
+
+## 4. Üçüncü taraf içerik
+
+- Lloyd's Register FOBAS Fuel Changeover Calculator — "© Lloyd's Register 2009"
+  (`FUEL CHANGEOVER PROCEDURES MANUAL.pdf` içinde)
+- Basic Crowd Management Guidebook — The Maritime Human Resource Institute Japan, Mart 2018
+- IACS Recommendation No. 72, IMO / MARPOL / SOLAS / STCW / MLC metinlerine atıflar —
+  ilgili kuruluşların mülkiyetindedir
+
+## 5. Markalar
+
+BLUE SAPPHIRE, SIGNUM, SIGNUM DESTEK HİZMETLERİ VE TİCARET A.Ş. ve burada geçen gemi,
+yazılım ve tedarikçi adları ilgili sahiplerinin tescilli markalarıdır. Bu bildirim,
+bu markalara ilişkin hiçbir hak vermez.

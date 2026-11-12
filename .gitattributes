@@ -1,0 +1,28 @@
+# Varsayilan: metin dosyalarini LF ile sakla
+* text=auto eol=lf
+
+# Ikili dosyalar - degistirme
+*.pdf binary
+*.docx binary
+*.doc binary
+*.xlsx binary
+*.xlsm binary
+*.pptx binary
+*.dwg binary
+*.rar binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.csv -text
+*.xls binary
+
+# Markdown ve metin dosyalari
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf

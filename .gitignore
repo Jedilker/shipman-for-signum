@@ -1,0 +1,37 @@
+# İşletim sistemi / editör artıkları
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+*.sublime-*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Geçici çıkarım dosyaları (bu projede üretildi, depoya girmez)
+*.tmp.txt
+_extract/
+_extracted/
+
+# Hassas / gizli
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+credentials.json
+secrets.*
+
+# Saha çalışması dosyaları — kişisel veri içerir, depoya girmez
+# (bu klasör masaüstündeki "Son Çalışmalar" klasörüyle aynı içeriktir)
+Son Çalışmalar/
+son-calismalar/
+*CREW_LIST*.xls*
+*Crew List*.xls*
